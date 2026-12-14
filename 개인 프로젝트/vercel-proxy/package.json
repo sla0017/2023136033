@@ -1,0 +1,6 @@
+{
+  "name": "shingu-bistro-proxy",
+  "version": "1.0.0",
+  "description": "신구대 식단 CORS 프록시",
+  "private": true
+}

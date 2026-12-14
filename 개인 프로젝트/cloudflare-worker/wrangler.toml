@@ -1,0 +1,6 @@
+name = "shingu-bistro-proxy"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# 무료 플랜 (Workers Free: 하루 100,000 요청 무료)
+# 배포 후 URL: https://shingu-bistro-proxy.<your-subdomain>.workers.dev
